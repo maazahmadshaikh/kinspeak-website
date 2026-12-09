@@ -17,231 +17,14 @@
 <meta name="description" content="Kinspeak is an Edmonton-based research consultancy offering oral history interviews, genealogy and family history research, Indigenous Knowledge and land-use studies, live GIS mapping and transcription for First Nations, Métis and Inuit communities.">
 <meta name="robots" content="noindex">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"ProfessionalService","name":"Kinspeak","url":"https://kinspeak.ca/","logo":"https://kinspeak.ca/assets/img/logo-mark.webp","image":"https://kinspeak.ca/assets/img/og-image.jpg","email":"info@kinspeak.ca","address":{"@type":"PostalAddress","streetAddress":"736 Decoteau Way","addressLocality":"Edmonton","addressRegion":"AB","postalCode":"T5E 6P4","addressCountry":"CA"},"areaServed":[{"@type":"AdministrativeArea","name":"Northwest Territories"},{"@type":"AdministrativeArea","name":"Alberta"},{"@type":"Country","name":"Canada"}],"description":"Oral history, genealogy and family history research, Indigenous Knowledge and land-use studies, live GIS mapping and transcription for First Nations, Métis and Inuit communities.","knowsAbout":["Oral history","Genealogy","Family history","Indigenous Knowledge studies","Traditional land use studies","GIS mapping","Transcription","OCAP"]}
+{"@context":"https://schema.org","@type":"ProfessionalService","name":"Kinspeak","url":"https://kinspeak.ca/","logo":"https://kinspeak.ca/assets/img/logo-mark.webp","image":"https://kinspeak.ca/assets/img/og-image.jpg","email":"info@kinspeak.ca","address":{"@type":"PostalAddress","addressLocality":"Edmonton","addressRegion":"AB","addressCountry":"CA"},"areaServed":[{"@type":"AdministrativeArea","name":"Northwest Territories"},{"@type":"AdministrativeArea","name":"Alberta"},{"@type":"Country","name":"Canada"}],"description":"Oral history, genealogy and family history research, Indigenous Knowledge and land-use studies, live GIS mapping and transcription for First Nations, Métis and Inuit communities.","knowsAbout":["Oral history","Genealogy","Family history","Indigenous Knowledge studies","Traditional land use studies","GIS mapping","Transcription","OCAP"]}
 </script>
 <link rel="icon" type="image/png" href="/assets/img/favicon.png">
 <link rel="apple-touch-icon" href="/assets/img/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,500;0,700;1,400&family=Alegreya+Sans:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
-<style>
-/* Colours sampled from the Kinspeak logo:
-   #0D5D7D wordmark and ring, #054161 deep shadow, #037AA5 feather,
-   #7BCBEA light sky, #5DB3A1 aurora */
-:root{
-  --kin-deep:#0D5D7D; --kin-deeper:#054161; --kin-feather:#037AA5; --kin-sky:#7BCBEA; --kin-aurora:#5DB3A1;
-  --bg:#FFFFFF; --surface:#EAF4F8; --ink:#17303C; --muted:#4A6572; --rule:#CFE2EA;
-  --heading:#0D5D7D; --link:#037AA5; --accent:#037AA5;
-  --hero-bg:linear-gradient(160deg,#0D5D7D 0%,#0A4D6B 50%,#054161 100%);
-  --hero-ink:#FFFFFF; --hero-soft:#D2EAF3; --contour:#3A9CB8; --trail:#5DB3A1;
-  --footer-bg:#054161;
-  --ph-bg:#FCF5E7; --ph-line:#C08A2E; --ph-ink:#7A5310;
-  --btn-bg:#037AA5; --btn-ink:#FFFFFF;
-  --focus:#E0A83E;
-  --wm:url("/assets/img/wordmark.png");
-  --serif:"Alegreya", Georgia, "Times New Roman", serif;
-  --sans:"Alegreya Sans", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-  color-scheme:light;
-  box-sizing:border-box;
-  padding-top:env(safe-area-inset-top,0px);
-  padding-bottom:env(safe-area-inset-bottom,0px);
-}
-@media (prefers-color-scheme: dark){
-  :root:not([data-theme="light"]){
-    --bg:#0B2531; --surface:#0F3142; --ink:#E3EFF4; --muted:#A9C3CF; --rule:#1F4B5E;
-    --heading:#EAF5F9; --link:#7BCBEA; --accent:#7BCBEA;
-    --hero-bg:linear-gradient(160deg,#08384D 0%,#062C3D 55%,#041E2A 100%);
-    --hero-soft:#C6E1EC; --contour:#1F6F8A; --footer-bg:#041E2A;
-    --ph-bg:#2A2517; --ph-line:#D4A04A; --ph-ink:#EBC687;
-    color-scheme:dark;
-  }
-}
-:root[data-theme="dark"]{
-  --bg:#0B2531; --surface:#0F3142; --ink:#E3EFF4; --muted:#A9C3CF; --rule:#1F4B5E;
-  --heading:#EAF5F9; --link:#7BCBEA; --accent:#7BCBEA;
-  --hero-bg:linear-gradient(160deg,#08384D 0%,#062C3D 55%,#041E2A 100%);
-  --hero-soft:#C6E1EC; --contour:#1F6F8A; --footer-bg:#041E2A;
-  --ph-bg:#2A2517; --ph-line:#D4A04A; --ph-ink:#EBC687;
-  color-scheme:dark;
-}
-*,*::before,*::after{box-sizing:inherit}
-html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px);-webkit-text-size-adjust:100%}
-@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:1.0625rem;line-height:1.6;font-variant-numeric:lining-nums}
-img{max-width:100%;height:auto}
-a{color:var(--link);text-underline-offset:.18em}
-a:hover{text-decoration-thickness:2px}
-:focus-visible{outline:3px solid var(--focus);outline-offset:3px;border-radius:2px}
-h1,h2,h3{font-family:var(--serif);color:var(--heading);font-weight:500;line-height:1.15;margin:0}
-h2{font-size:clamp(2rem,4vw,2.75rem);letter-spacing:-.005em}
-h3{font-size:1.35rem}
-p{margin:0 0 1rem;max-width:38rem}
-.wrap{max-width:72rem;margin:0 auto;padding:0 clamp(1.25rem,4vw,2.5rem)}
-.section{padding:clamp(3.5rem,8vw,6rem) 0}
-.section-intro{color:var(--muted);font-size:1.15rem;margin-top:.75rem}
-.skip{position:absolute;left:-999px;top:.5rem;background:var(--bg);color:var(--link);padding:.5rem .75rem;z-index:50}
-.skip:focus{left:.75rem}
-
-/* Placeholder boxes (not used on the live page) */
-.ph{border:1.5px dashed var(--ph-line);background:var(--ph-bg);color:var(--ph-ink);border-radius:6px;padding:1rem 1.15rem;font-size:.98rem;line-height:1.5}
-.ph strong{display:block;font-weight:700;margin-bottom:.15rem}
-.ph p{margin:0;max-width:none}
-.ph-photo{display:flex;align-items:center;justify-content:center;text-align:center}
-.draft-bar{background:var(--ph-bg);color:var(--ph-ink);border-bottom:1.5px dashed var(--ph-line);font-size:.95rem;padding:.55rem 0}
-.draft-bar p{margin:0;max-width:none}
-
-/* Header */
-.site-header{background:var(--bg);border-bottom:1px solid var(--rule);z-index:20}
-.header-inner{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.5rem 2rem;padding-top:.85rem;padding-bottom:.85rem}
-.brand{display:flex;align-items:center;gap:.7rem;text-decoration:none;color:var(--heading)}
-.mark{display:flex;background:#FFFFFF;border-radius:10px;padding:4px 6px;flex:none}
-.mark img{display:block;height:52px;width:auto}
-.wordmark{display:block;width:144px;height:20px;background:var(--heading);-webkit-mask:var(--wm) left center/contain no-repeat;mask:var(--wm) left center/contain no-repeat}
-@media (max-width:420px){.mark img{height:44px}.wordmark{width:122px;height:17px}}
-.visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-.nav ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:.25rem 1.4rem}
-.nav a{color:var(--ink);text-decoration:none;font-weight:500;padding:.35rem 0;display:inline-block;border-bottom:2px solid transparent}
-.nav a:hover{border-bottom-color:var(--accent)}
-@media (min-width:760px){
-  .site-header{position:sticky;top:env(safe-area-inset-top,0px)}
-  html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 78px)}
-}
-
-/* Hero */
-.hero{position:relative;overflow:hidden;background:var(--hero-bg);color:var(--hero-ink);padding:clamp(4.5rem,11vw,8rem) 0 clamp(4rem,10vw,7rem)}
-.hero-map{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
-.hero-map .lines{fill:none;stroke:var(--contour);stroke-width:1.15;opacity:.55}
-.hero-map .trail{fill:none;stroke:var(--trail);stroke-width:2;stroke-dasharray:2 7;stroke-linecap:round;opacity:.9}
-.hero-map .stop{fill:var(--trail)}
-.hero-inner{position:relative}
-.hero h1{color:var(--hero-ink);font-size:clamp(2.7rem,7.4vw,5rem);line-height:1.02;letter-spacing:-.012em}
-.hero h1 span{display:block}
-.hero-eyebrow{color:var(--hero-soft);font-weight:700;letter-spacing:.04em;text-transform:uppercase;font-size:.9rem;margin:0 0 1rem}
-.hero-lead{color:var(--hero-soft);font-size:clamp(1.15rem,2.2vw,1.3rem);line-height:1.55;max-width:32rem;margin:1.5rem 0 2rem}
-.btns{display:flex;flex-wrap:wrap;gap:.75rem}
-.btn{display:inline-block;font-family:var(--sans);font-weight:700;font-size:1.02rem;text-decoration:none;padding:.8rem 1.35rem;border-radius:999px;border:2px solid transparent;line-height:1.2}
-.btn-light{background:#FFFFFF;color:#0D5D7D}
-.btn-light:hover{background:#E2F1F7}
-.btn-ghost{color:#FFFFFF;border-color:rgba(255,255,255,.7)}
-.btn-ghost:hover{border-color:#FFFFFF;background:rgba(255,255,255,.08)}
-.btn-solid{background:var(--btn-bg);color:var(--btn-ink)}
-.btn-solid:hover{filter:brightness(1.1)}
-@media (max-width:759px){.hero-map{opacity:.6}}
-@media (min-width:760px){.hero-map{-webkit-mask-image:linear-gradient(to right,transparent 5%,#000 55%);mask-image:linear-gradient(to right,transparent 5%,#000 55%)}}
-@media (prefers-reduced-motion: no-preference){
-  .hero-map .trail{stroke-dashoffset:900;animation:walk 3.2s ease-out .3s forwards}
-  @keyframes walk{to{stroke-dashoffset:0}}
-}
-
-/* About */
-.about-grid{display:grid;gap:2.5rem;align-items:start}
-@media (min-width:860px){.about-grid{grid-template-columns:1.25fr 1fr;gap:4rem}}
-.about-grid h2{margin-bottom:1.25rem}
-.about-text > p{font-size:1.12rem}
-.about-photo{aspect-ratio:4/3;min-height:220px}
-
-/* Approach */
-.approach{background:var(--surface)}
-.principles{display:grid;gap:2rem;margin-top:2.25rem}
-@media (min-width:860px){.principles{grid-template-columns:repeat(3,1fr);gap:2.5rem}}
-.principle{border-top:3px solid var(--accent);padding-top:1.1rem}
-.principle h3{margin-bottom:.55rem}
-.principle p{color:var(--ink);margin:0}
-
-/* Services */
-.services{display:grid;gap:0 3.5rem;margin-top:2.25rem}
-@media (min-width:760px){.services{grid-template-columns:1fr 1fr}}
-.service{border-top:1px solid var(--rule);padding:1.4rem 0 1.5rem}
-.service h3{margin-bottom:.4rem}
-.service p{margin:0;color:var(--ink)}
-.services-more{margin-top:1.5rem}
-
-.kind-words{margin-top:1rem}
-
-/* Team */
-.team{display:grid;gap:2.5rem 2.5rem;margin-top:2.25rem;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
-.member .ph-photo{aspect-ratio:1/1;margin-bottom:1.1rem;font-size:.95rem}
-.member h3{font-size:1.4rem}
-.role{color:var(--accent);font-weight:700;margin:.2rem 0 .7rem;line-height:1.35}
-.member p{font-size:1rem}
-.status{display:inline-block;font-size:.85rem;color:var(--ph-ink);background:var(--ph-bg);border:1px dashed var(--ph-line);border-radius:999px;padding:.12rem .65rem}
-
-/* Photos */
-.photo{margin:0}
-.photo img{display:block;width:100%;height:100%;object-fit:cover;border-radius:6px;background:var(--surface)}
-.photo figcaption{font-size:.92rem;color:var(--muted);margin-top:.55rem;line-height:1.4}
-.about-photo-real{aspect-ratio:1/1}
-.about-photo-real img{object-position:50% 38%}
-.about-photo-real img{height:100%}
-.member-photo{aspect-ratio:1/1;width:100%;object-fit:cover;border-radius:6px;display:block;margin-bottom:1.1rem;background:var(--surface)}
-.photo .place{display:block;font-size:.85rem;color:var(--accent);margin-top:.15rem;letter-spacing:.01em}
-.memorial figure{margin:0}
-.memorial figcaption{font-size:.92rem;color:var(--muted);margin-top:.55rem;line-height:1.4}
-.memorial .years{font-family:var(--serif);color:var(--muted);font-size:1.15rem;margin:-.35rem 0 .9rem}
-
-/* Process */
-.process{background:var(--surface)}
-.steps{list-style:none;margin:2.25rem 0 0;padding:0;display:grid;gap:1.5rem 2.5rem;counter-reset:step}
-@media (min-width:760px){.steps{grid-template-columns:1fr 1fr}}
-@media (min-width:1080px){.steps{grid-template-columns:repeat(4,1fr)}}
-.steps li{counter-increment:step;border-top:1px solid var(--rule);padding-top:1rem}
-.steps li::before{content:counter(step);display:block;font-family:var(--serif);font-size:2rem;line-height:1;color:var(--accent);margin-bottom:.4rem}
-.steps h3{font-size:1.2rem;margin-bottom:.35rem}
-.steps p{margin:0;font-size:1rem}
-
-.member-email{margin:-.35rem 0 .7rem;font-size:.98rem}
-.team-contacts{margin:1.25rem 0 0;padding:0;list-style:none;display:grid;gap:.35rem}
-.ack{max-width:44rem}
-
-/* Memorial */
-.memorial{background:var(--bg)}
-.memorial .wrap{border-top:1px solid var(--rule);padding-top:clamp(3rem,7vw,4.5rem)}
-.memorial.section{padding-top:0}
-.memorial-inner{display:grid;gap:1.75rem;align-items:center;max-width:62rem}
-@media (min-width:760px){.memorial-inner{grid-template-columns:minmax(0,26rem) 1fr;gap:2.75rem}}
-.memorial img{width:100%;height:auto;border-radius:6px;display:block}
-.memorial .eyebrow-line{color:var(--muted);font-size:1rem;margin:0 0 .35rem}
-.memorial h2{margin-bottom:.75rem}
-.memorial p{margin-bottom:.85rem}
-
-/* Contact */
-.contact{background:var(--surface)}
-.contact-grid{display:grid;gap:2.5rem}
-@media (min-width:860px){.contact-grid{grid-template-columns:1.1fr 1fr;gap:4rem;align-items:start}}
-.contact-grid h2{margin-bottom:1rem}
-.details{margin:0;display:grid;gap:1.25rem}
-.details dt{font-family:var(--serif);font-size:1.2rem;color:var(--heading);font-weight:500}
-.details dd{margin:.15rem 0 0;font-size:1.08rem}
-.details address{font-style:normal}
-
-/* Footer */
-.site-footer{background:var(--footer-bg);color:#DCEBF2;padding:2.75rem 0 2.25rem;font-size:.95rem}
-.footer-inner{display:grid;gap:1.25rem}
-.site-footer p{margin:0;max-width:44rem}
-.footer-brand{display:flex;align-items:center;gap:.8rem}
-.wordmark-light{background:#FFFFFF}
-.site-footer .ph{background:rgba(255,255,255,.06);border-color:#D4A04A;color:#EBC687}
-
-/* Photo backdrops */
-.backdrop{position:relative;isolation:isolate;overflow:hidden;color:#FFFFFF;background:#05283A}
-.backdrop .bg{position:absolute;inset:0;z-index:-2;margin:0}
-.backdrop .bg img{width:100%;height:100%;object-fit:cover;display:block}
-.backdrop::before{content:"";position:absolute;inset:0;z-index:-1;background:var(--veil)}
-.backdrop h2{color:#FFFFFF}
-.backdrop p,.backdrop dd{color:#E4F0F5}
-.backdrop a{color:#BFE6F5}
-.backdrop .section-intro{color:#D2EAF3}
-.credit{position:absolute;right:clamp(1rem,3vw,2rem);bottom:.8rem;margin:0;font-size:.8rem;color:rgba(255,255,255,.85);text-shadow:0 1px 3px rgba(0,0,0,.6);max-width:none}
-.band{--veil:linear-gradient(90deg,rgba(4,30,44,.8) 0%,rgba(4,30,44,.45) 55%,rgba(4,30,44,.1) 100%);min-height:clamp(22rem,50vw,32rem);display:flex;align-items:center;padding:4rem 0}
-@media (max-width:759px){.band{--veil:linear-gradient(180deg,rgba(4,30,44,.15) 0%,rgba(4,30,44,.85) 75%);align-items:flex-end}}
-.band .wrap{width:100%}
-.band p.section-intro{font-size:clamp(1.15rem,2.2vw,1.35rem);max-width:30rem}
-.contact.backdrop{--veil:linear-gradient(90deg,rgba(4,30,44,.8) 0%,rgba(4,30,44,.55) 60%,rgba(4,30,44,.4) 100%);padding-bottom:clamp(5rem,10vw,7rem)}
-.contact.backdrop .details dt{color:#FFFFFF}
-.contact.backdrop .btn-solid{background:#FFFFFF;color:#0D5D7D}
-.about-photo-full img{display:block;width:100%;height:auto;border-radius:6px}
-.photo .place{display:block;font-size:.85rem;color:var(--accent);margin-top:.15rem}
-</style>
+<link rel="stylesheet" href="/assets/css/kinspeak.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -309,12 +92,12 @@ p{margin:0 0 1rem;max-width:38rem}
     <circle class="stop" cx="560" cy="232" r="5.5"/>
   </svg>
   <div class="wrap hero-inner">
-    <p class="hero-eyebrow">Oral history · Genealogy · Land use · GIS mapping</p>
-    <h1 id="hero-title"><span>Mapping Lineage</span><span class="visually-hidden">,</span> <span>Honouring Voice</span></h1>
+    <h1 id="hero-title">Oral history, genealogy and <span style="white-space:nowrap">land-use</span> research for Indigenous Nations</h1>
+    <p class="hero-slogan">Mapping Lineage, Honouring Voice</p>
     <p class="hero-lead">Kinspeak is a research consultancy based in Edmonton. We help First Nations, Métis and Inuit communities and organizations record their stories, trace and reconnect their families, and map their ties to the land.</p>
     <div class="btns">
       <a class="btn btn-light" href="#services">See our services</a>
-      <a class="btn btn-ghost" href="mailto:info@kinspeak.ca?subject=Scoping%20call%20request&amp;body=Hello%20Kinspeak%2C%0A%0AWe%20would%20like%20to%20set%20up%20a%20first%20conversation%20about%20a%20project.%0A%0ACommunity%20or%20organization%3A%0AWhat%20we%20hope%20to%20learn%20or%20record%3A%0AServices%20of%20interest%20%28oral%20history%2C%20genealogy%2C%20family%20history%2C%20land%20use%2C%20mapping%2C%20transcription%29%3A%0ARough%20timeline%3A%0ABest%20way%20and%20time%20to%20reach%20us%3A%0A%0AThank%20you%2C%0A">Book a scoping call</a>
+      <a class="btn btn-ghost" href="#contact">Start a conversation</a>
     </div>
   </div>
 </section>
@@ -369,28 +152,34 @@ p{margin:0 0 1rem;max-width:38rem}
     <p class="section-intro">Each project is planned together with the people it serves.</p>
     <div class="services">
       <div class="service">
-        <h3>Oral history interviews</h3>
+        <h3><a href="services/oral-history/">Oral history interviews</a></h3>
         <p>Recorded conversations with Elders and community members about their lives, families and history, kept for future generations.</p>
+        <a class="more" href="services/oral-history/">More about oral history interviews<span class="visually-hidden"> service</span></a>
       </div>
       <div class="service">
-        <h3>Genealogy research and reports</h3>
+        <h3><a href="services/genealogy/">Genealogy research and reports</a></h3>
         <p>Family history research that brings together archival records, such as church, census, treaty and scrip records and fur trade archives, with what families remember, written up in clear, readable reports.</p>
+        <a class="more" href="services/genealogy/">More about genealogy research and reports<span class="visually-hidden"> service</span></a>
       </div>
       <div class="service">
-        <h3>Indigenous Knowledge and land-use studies</h3>
+        <h3><a href="services/land-use/">Indigenous Knowledge and land-use studies</a></h3>
         <p>Studies that record how a community has used, travelled and cared for the land, prepared for and controlled by the community.</p>
+        <a class="more" href="services/land-use/">More about Indigenous Knowledge and land-use studies<span class="visually-hidden"> service</span></a>
       </div>
       <div class="service">
-        <h3>Interviews with live mapping</h3>
+        <h3><a href="services/live-mapping/">Interviews with live mapping</a></h3>
         <p>Interviews where the places people talk about are marked on a digital map (GIS) as they speak, so stories and locations stay together.</p>
+        <a class="more" href="services/live-mapping/">More about interviews with live mapping<span class="visually-hidden"> service</span></a>
       </div>
       <div class="service">
-        <h3>Transcription</h3>
+        <h3><a href="services/transcription/">Transcription</a></h3>
         <p>Accurate, readable written transcripts of recorded interviews.</p>
+        <a class="more" href="services/transcription/">More about transcription<span class="visually-hidden"> service</span></a>
       </div>
       <div class="service">
-        <h3>Family trees and reunification</h3>
+        <h3><a href="services/family-trees/">Family trees and reunification</a></h3>
         <p>Family trees and kinship charts that help Nation members find relatives and understand how families connect. We draw on records and on what families and Elders know, including customary adoption and extended family ties, and we keep personal information private. Our research supports the Nation's own work; we do not make legal, membership or child welfare decisions.</p>
+        <a class="more" href="services/family-trees/">More about family trees and reunification<span class="visually-hidden"> service</span></a>
       </div>
     </div>
   </div>
@@ -452,64 +241,72 @@ p{margin:0 0 1rem;max-width:38rem}
         <img class="member-photo" src="/assets/img/andrea.webp" alt="Andrea McInnes Williams" loading="lazy" style="object-position:50% 30%">
         <h3>Andrea McInnes Williams</h3>
         <p class="role">Founder and Project Director</p>
-        <p class="member-email"><a href="mailto:andrea@kinspeak.ca">andrea@kinspeak.ca</a></p>
         <p>Andrea, who is Métis, founded Kinspeak and leads its oral history and genealogy work. She was previously a research contractor with the Métis Heritage Association of the NWT, holds a BA in History from the University of Alberta, and is a long-time resident of the Northwest Territories.</p>
       </article>
       <article class="member">
         <img class="member-photo" src="/assets/img/maaz.webp" alt="Maaz Ahmad Shaikh" loading="lazy">
         <h3>Maaz Ahmad Shaikh, PhD</h3>
         <p class="role">Lead Researcher and GIS Specialist</p>
-        <p class="member-email"><a href="mailto:maaz@kinspeak.ca">maaz@kinspeak.ca</a><br><a href="https://maazahmadshaikh.github.io" target="_blank" rel="noopener">maazahmadshaikh.github.io</a></p>
         <p>Maaz holds a PhD in Linguistics from the University of Alberta (2026). His work focuses on community-based documentation of endangered languages and knowledge, including recording, transcription, archiving and GIS mapping. At Kinspeak, he maps places and land use as interviews happen and looks after recordings, transcripts and data.</p>
       </article>
       <article class="member">
         <img class="member-photo" src="/assets/img/placeholder-person.webp" alt="" loading="lazy">
         <h3>Gillian Zubko</h3>
         <p class="role">Interviewer and Participant Coordinator</p>
-        <p class="member-email"><a href="mailto:gillian@kinspeak.ca">gillian@kinspeak.ca</a></p>
         <p>Gillian was born in Aklavik and raised in Inuvik. She conducts interviews and coordinates scheduling with participants.</p>
       </article>
     </div>
+    <p class="remember">In loving memory of Pi Kennedy, 1926–2026. <a href="remembering-pi-kennedy/">Read our tribute</a></p>
   </div>
 </section>
 
-<section class="section memorial" aria-labelledby="memorial-title">
-  <div class="wrap memorial-inner">
-    <figure><img src="/assets/img/pi-kennedy-interview.webp" alt="Gillian Zubko interviewing Pi Kennedy, with Andrea McInnes Williams beside them" loading="lazy"><figcaption>Gillian Zubko interviewing Pi Kennedy, 2025</figcaption></figure>
-    <div>
-      <p class="eyebrow-line">In loving memory</p>
-      <h2 id="memorial-title">Pi Kennedy</h2>
-      <p class="years">1926–2026</p>
-      <p>We remember Pi with gratitude and affection, and hold his family in our thoughts.</p>
-    </div>
-  </div>
-</section>
 
 <section id="contact" class="section contact backdrop" aria-labelledby="contact-title">
   <figure class="bg"><img src="/assets/img/fort-smith-road-clouds.webp" alt="" loading="lazy" style="object-position:50% 40%"></figure>
   <div class="wrap contact-grid">
     <div>
       <h2 id="contact-title">Start a conversation</h2>
-      <p>To ask about a project or any of our services, book a first conversation with us. Tell us about your community or organization, what you hope to learn and your timeline, and we will talk through the scope and give you a quote.</p>
-      <p>Please keep personal, family or confidential community information out of a first email. We will agree with you on how to share it once the project is set up.</p>
-      <div class="btns" style="margin-top:1.5rem">
-        <a class="btn btn-solid" href="mailto:info@kinspeak.ca?subject=Scoping%20call%20request&amp;body=Hello%20Kinspeak%2C%0A%0AWe%20would%20like%20to%20set%20up%20a%20first%20conversation%20about%20a%20project.%0A%0ACommunity%20or%20organization%3A%0AWhat%20we%20hope%20to%20learn%20or%20record%3A%0AServices%20of%20interest%20%28oral%20history%2C%20genealogy%2C%20family%20history%2C%20land%20use%2C%20mapping%2C%20transcription%29%3A%0ARough%20timeline%3A%0ABest%20way%20and%20time%20to%20reach%20us%3A%0A%0AThank%20you%2C%0A">Book a scoping call</a>
-      </div>
+      <p>Tell us about your community or organization, what you hope to learn and your timeline. We will talk through the scope with you and give you a quote.</p>
+      <form class="inquiry" id="inquiry" action="mailto:info@kinspeak.ca" method="post" enctype="text/plain">
+        <div class="two">
+          <div><label for="f-name">Your name</label><input id="f-name" name="name" autocomplete="name" required></div>
+          <div><label for="f-role">Your role</label><input id="f-role" name="role" autocomplete="organization-title"></div>
+        </div>
+        <div class="two">
+          <div><label for="f-org">Nation or organization</label><input id="f-org" name="organization" autocomplete="organization" required></div>
+          <div><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
+        </div>
+        <div class="two">
+          <div><label for="f-type">Type of project</label><select id="f-type" name="project">
+            <option>Oral history</option><option>Genealogy research</option><option>Family trees and reunification</option>
+            <option>Indigenous Knowledge or land-use study</option><option>Mapping</option><option>Transcription</option><option>Not sure yet</option></select></div>
+          <div><label for="f-time">Timeline</label><input id="f-time" name="timeline" placeholder="For example, spring 2027"></div>
+        </div>
+        <div><label for="f-msg">About your project</label><textarea id="f-msg" name="message"></textarea></div>
+        <p class="hint">Please keep personal, family or confidential community information out of this first message. We will agree with you on how to share it once the project is set up.</p>
+        <button class="btn btn-solid" type="submit">Send inquiry</button>
+      </form>
     </div>
-    <dl class="details">
-      <div>
-        <dt>Email</dt>
-        <dd><a href="mailto:info@kinspeak.ca">info@kinspeak.ca</a></dd>
-      </div>
-      <div>
-        <dt>Address</dt>
-        <dd><address>736 Decoteau Way<br>Edmonton, AB T5E 6P4</address></dd>
-      </div>
-      <div>
-        <dt>Where we work</dt>
-        <dd>Western and Northern Canada, in person or remotely</dd>
-      </div>
-    </dl>
+    <div class="side">
+      <dl class="details">
+        <div>
+          <dt>Email</dt>
+          <dd><a href="mailto:info@kinspeak.ca">info@kinspeak.ca</a></dd>
+        </div>
+        <div>
+          <dt>Location</dt>
+          <dd>Edmonton, Alberta, on Treaty 6 territory</dd>
+        </div>
+        <div>
+          <dt>Where we work</dt>
+          <dd>Western and Northern Canada, in person or remotely</dd>
+        </div>
+        <div>
+          <dt>Capabilities statement</dt>
+          <dd><a href="/assets/Kinspeak-Capabilities-Statement.pdf">Download the two-page PDF</a></dd>
+        </div>
+      </dl>
+    </div>
   </div>
   <p class="credit">Cloud formations on the road to Fort Smith, NWT</p>
 </section>
@@ -525,5 +322,12 @@ p{margin:0 0 1rem;max-width:38rem}
     <p>© 2026 Kinspeak. Edmonton, Alberta.</p>
   </div>
 </footer>
+<script>
+document.getElementById('inquiry').addEventListener('submit',function(e){
+  e.preventDefault();var f=e.target,v=function(n){return (f.elements[n].value||'').trim()};
+  var body='Name: '+v('name')+'\nRole: '+v('role')+'\nNation or organization: '+v('organization')+'\nEmail: '+v('email')+'\nType of project: '+v('project')+'\nTimeline: '+v('timeline')+'\n\n'+v('message')+'\n';
+  window.location.href='mailto:info@kinspeak.ca?subject='+encodeURIComponent('Project inquiry: '+v('organization'))+'&body='+encodeURIComponent(body);
+});
+</script>
 </body>
 </html>
