@@ -247,8 +247,16 @@ p{margin:0 0 1rem;max-width:38rem}
 .inquiry .hint{font-size:.92rem;color:#D2EAF3;margin:0}
 .inquiry button{cursor:pointer;justify-self:start}
 .contact .side p{margin:.2rem 0 1rem}
-.gallery{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem;margin-top:2.25rem}
-@media (min-width:860px){.gallery{grid-template-columns:repeat(3,1fr);gap:1.5rem}}
-.gallery figure{margin:0}
-.gallery img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:6px;display:block;background:var(--surface)}
-.gallery figcaption{font-size:.92rem;color:var(--muted);margin-top:.45rem;line-height:1.35}
+.album-tabs{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:2rem}
+.album-tabs button{font:inherit;font-weight:700;font-size:1rem;padding:.5rem 1.1rem;border-radius:999px;border:2px solid var(--accent);background:transparent;color:var(--accent);cursor:pointer}
+.album-tabs button[aria-selected=true]{background:var(--accent);color:var(--bg)}
+.album{margin-top:1.25rem}
+.track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;border-radius:8px;background:var(--surface);scrollbar-width:none}
+.track::-webkit-scrollbar{display:none}
+.slide{flex:0 0 100%;scroll-snap-align:start;margin:0;display:flex;flex-direction:column;align-items:center}
+.slide img{width:100%;height:clamp(16rem,52vw,32rem);object-fit:contain;display:block;background:#05283A}
+.slide figcaption{padding:.65rem 1rem;font-size:1rem;color:var(--ink);text-align:center}
+.album-nav{display:flex;align-items:center;justify-content:center;gap:1.25rem;margin-top:.75rem}
+.album-nav button{font-size:1.25rem;width:2.75rem;height:2.75rem;border-radius:50%;border:2px solid var(--accent);background:transparent;color:var(--accent);cursor:pointer}
+.album-nav button:hover{background:var(--surface)}
+.album-nav .count{min-width:4rem;text-align:center;color:var(--muted);font-variant-numeric:tabular-nums}
